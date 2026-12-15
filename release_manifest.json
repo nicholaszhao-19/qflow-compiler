@@ -22,8 +22,8 @@
     },
     {
       "path": "CITATION.cff",
-      "bytes": 470,
-      "sha256": "385b929599471b453d43facc884eef24e4cd60f3e0cc4d2c9ef5809a045ca3da"
+      "bytes": 564,
+      "sha256": "5d8760da284a8aa5bbdaf29bf42ed7121a942000727fe19cad0958382327c5f8"
     },
     {
       "path": "LICENSE",
@@ -32,8 +32,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 4085,
-      "sha256": "33f87311edafa9cd956fb0e7892c6806193a6f98771a55173191d6c7241f256f"
+      "bytes": 5298,
+      "sha256": "2b5551147cba8f400daa68eb145212e6863639482c4854730cd5c072bc9ecfe1"
     },
     {
       "path": "THIRD_PARTY_NOTICES.md",
@@ -179,6 +179,11 @@
       "path": "data/oracle_circuits/smooth_gmm_n4_rank2_f5.qpy",
       "bytes": 120832,
       "sha256": "2852fd128366dc18b4f72ed5e403bacaecc95fb538a09dfbd6bafaf21468a8c2"
+    },
+    {
+      "path": "docs/README.md",
+      "bytes": 1257,
+      "sha256": "34b8f4b3b4b8dc143f2d90ef7acbf54d6d05eed5d91c21bd2d10009e84237b9c"
     },
     {
       "path": "docs/archive/README.md",

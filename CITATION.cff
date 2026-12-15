@@ -6,6 +6,8 @@ version: "1"
 authors:
   - given-names: Nicholas
     family-names: Zhao
+    orcid: "https://orcid.org/0009-0002-0281-2435"
+    affiliation: "Imperial College London"
 repository-code: "https://github.com/nicholaszhao-19/qflow-compiler"
 license: MIT
 abstract: "Reversible phase oracles for learned wavefunction flows, with circuit benchmarks for tensor trains, lookup and diagonal synthesis."
