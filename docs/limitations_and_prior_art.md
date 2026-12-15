@@ -43,7 +43,7 @@ flow. Direct same-field characteristics and convergence studies provide the
 numerical validation used here.
 
 The independent sample sliced-W1 metric and normalized grid TV answer different
-questions. For the recorded seed, a small sample sliced-W1 does **not** imply
+questions. For the recorded seed, a small sample sliced-W1 does not imply
 negligible model error: the fine-grid learned/target discrepancy remains about
 0.116 TV. The fine-grid wave/learned discrepancy is about 0.000279 TV. These
 measure model error and simulation error separately. Normalized node densities
@@ -85,7 +85,7 @@ wall time are outside scope.
 MLAE uses an actual preparation A, its actual inverse A-dagger, an event phase
 oracle and a zero-state reflection. It requires no controlled A in this
 construction, so no controlled-call cost is omitted. It estimates the event
-probability of the **compiled prepared state**. Product-formula, spatial and
+probability of the compiled prepared state. Product-formula, spatial and
 model biases are retained separately and do not vanish with more shots.
 
 Native gates are executed once along the required statevector trajectories;

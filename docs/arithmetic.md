@@ -18,7 +18,7 @@ is exactly
 \widetilde V(x)=2^{-df}C_1(x_1)\cdots C_d(x_d).
 \]
 
-The multiplication and addition circuits perform **exact integer contraction**.
+The multiplication and addition circuits perform exact integer contraction.
 There is no intermediate fixed-point rounding, division oracle, floating-point
 gate, or ignored overflow. The approach deliberately trades growing register
 width for a simple, auditable precision model. It is not claimed to be the
@@ -61,7 +61,7 @@ a CNOT. Constant columns and identical subtrees are simplified at compilation.
 
 This follows the established coherent unary-selection/QROM access model used
 in Babbush et al. The particular implementation retains exact CCX gates and
-is **not** the measurement-assisted temporary-AND construction. In particular,
+is not the measurement-assisted temporary-AND construction. In particular,
 the measurement-assisted 4T lookup/unlookup numbers must not be assigned to
 this circuit without actually changing the implementation and its fault-
 tolerant assumptions.
@@ -124,7 +124,7 @@ For a classical constant coefficient, sum only over its nonzero signed-
 magnitude bit positions \(j<w\). Each such position has
 \(2(w-j-1)\) CCX and \(6(w-j)-2-\mathbf 1_{w-j=1}\) CX gates.
 
-Let \(Q_j\) denote the **measured** gate count of the simplified QROM load for
+Let \(Q_j\) denote the measured gate count of the simplified QROM load for
 core \(j\), for either gate type separately. Let \(M_j\) be the sum of
 multiply-accumulate counts over that core's matrix entries. The full oracle
 has
@@ -214,7 +214,7 @@ measured error. The standard phase Lipschitz bound is
 
 For a finite grid, the actual diagonal-unitary error is exactly the maximum
 of \(|e^{i\beta V(x)}-e^{i\beta\widetilde V(x)}|\) over all addresses. The
-comparator must include arithmetic approximation **and** any separate
+comparator must include arithmetic approximation and any separate
 rotation-synthesis budget.
 
 ## Validation strategy and scope

@@ -16,19 +16,14 @@
       "sha256": "ceddcb1cd47763406b5cd6a450a3dcd7f16d3e54b0049ae561fe653388598684"
     },
     {
-      "path": "AGENTS.md",
-      "bytes": 896,
-      "sha256": "baac73f886d9b0fd49b031fdc8b93280dc841d668305607e76cb56034f14df30"
-    },
-    {
       "path": "CHANGELOG.md",
       "bytes": 325,
       "sha256": "04ab4f93419882600c62ae425229128ae1cfa78c053e15bf5fef50c938db2bc3"
     },
     {
       "path": "CITATION.cff",
-      "bytes": 470,
-      "sha256": "385b929599471b453d43facc884eef24e4cd60f3e0cc4d2c9ef5809a045ca3da"
+      "bytes": 564,
+      "sha256": "5d8760da284a8aa5bbdaf29bf42ed7121a942000727fe19cad0958382327c5f8"
     },
     {
       "path": "LICENSE",
@@ -37,8 +32,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 4105,
-      "sha256": "fbb9cea44e6f94d5ab4180218a19630a0bfefeaec8fb91d4bc388b100dc4480f"
+      "bytes": 5286,
+      "sha256": "68f7d1c3fd2f9aab19d1dedacf058c5a82f2f930bb74fb5228844ba6e753c5f0"
     },
     {
       "path": "THIRD_PARTY_NOTICES.md",
@@ -186,29 +181,34 @@
       "sha256": "2852fd128366dc18b4f72ed5e403bacaecc95fb538a09dfbd6bafaf21468a8c2"
     },
     {
+      "path": "docs/README.md",
+      "bytes": 1257,
+      "sha256": "34b8f4b3b4b8dc143f2d90ef7acbf54d6d05eed5d91c21bd2d10009e84237b9c"
+    },
+    {
       "path": "docs/archive/README.md",
       "bytes": 1308,
       "sha256": "ac596b05f216ae40eaec502720ecce5c4a98acf15397a0d7f1bcec7edb173f1f"
     },
     {
       "path": "docs/arithmetic.md",
-      "bytes": 11807,
-      "sha256": "d98ea4128054fc431fccf09f1f2c005c274bd1a834e33362e92e47c6604f3bd4"
+      "bytes": 11791,
+      "sha256": "efb882bdbff5b269618511bddb267bcdd4a4dde5711a41dfabc5c76cf2a508cf"
     },
     {
       "path": "docs/error_accounting.md",
-      "bytes": 8219,
-      "sha256": "c5ce38d3fef686067a30b3b9a27ed32cf3276a98ae52c2429fc30b590b9654ba"
+      "bytes": 8215,
+      "sha256": "ada1494c145a7542492d17564d8bd66aeb936a41981a29828273423637d50b9d"
     },
     {
       "path": "docs/inference_methods.md",
-      "bytes": 15503,
-      "sha256": "30764fd02c1e07939fff5cf5bd8e1251f0aaa2300d3f3c0b10709394e770a8ca"
+      "bytes": 15455,
+      "sha256": "f3c8fab176ac67618054bd12001851a6e37a0f8895573adaffb55c5a48dcbad5"
     },
     {
       "path": "docs/limitations_and_prior_art.md",
-      "bytes": 6659,
-      "sha256": "5e23ee384050835c81c0ce4be00a0f5f484bc1cf7e09b938e75042155d96aa1e"
+      "bytes": 6651,
+      "sha256": "8ea9eba119044479497d79ca41145899799947100a20df34e577a69f955401ed"
     },
     {
       "path": "docs/literature_verified.md",
@@ -222,8 +222,8 @@
     },
     {
       "path": "docs/release_audit.md",
-      "bytes": 4324,
-      "sha256": "6cee1244023e3c45269438d287092608e94e6613488d26114663d6074f4c78ef"
+      "bytes": 4208,
+      "sha256": "f476c16278a2e78ab8682d234e8a5424fb6d61e71acdd1e90c53052eac7d7f09"
     },
     {
       "path": "docs/reproduction.md",
@@ -232,28 +232,28 @@
     },
     {
       "path": "docs/resource_model.md",
-      "bytes": 11107,
-      "sha256": "b0000b88ad3c84cf847cfbb8d3f367564c8e2d4c10f50f51c3071727f35474ce"
+      "bytes": 11091,
+      "sha256": "855f48d9b5a3de9cebe72c3b5354f60a0b1b9901b1f76cf210bb2f5b97923b81"
     },
     {
       "path": "docs/smooth_methods.md",
-      "bytes": 13419,
-      "sha256": "73eae363fa7ea39ff69ec514646af66a1c8710e78508814d190c75a0cb626f1d"
+      "bytes": 13391,
+      "sha256": "068fa31c5e1997debcbd98188bb99c5f226d00a43ce5945c7f309e0485f47b16"
     },
     {
       "path": "docs/training_and_data.md",
-      "bytes": 11000,
-      "sha256": "5c15acff3da35ab2ad23d434059ca0e997e028c56f0424daa832919c29e6adbe"
+      "bytes": 10989,
+      "sha256": "d3290e16ee4cca967a26a6fc8795bec2cb540c07bb786cfa872b4f1bfd44c119"
     },
     {
       "path": "docs/v03_literature.md",
-      "bytes": 10894,
-      "sha256": "0cefc788d7e1e352405899b19ea26490028f335aa10f423851c70d753bd77507"
+      "bytes": 10890,
+      "sha256": "b73366f3c843d125f2c4813d68d589606eb283a8127143abc760564cdb9e71d5"
     },
     {
       "path": "docs/v03_precision.md",
-      "bytes": 11958,
-      "sha256": "0034566dea6c13d5cb038a2f6a091df572b6c3b4cb6de70e88b871ab89ee1ea4"
+      "bytes": 11946,
+      "sha256": "df5891b06b8b62fffa2401bc626d4c45da48b6ed23b62397864c6934e2123f7b"
     },
     {
       "path": "figures/v03_oracle_frontier.png",

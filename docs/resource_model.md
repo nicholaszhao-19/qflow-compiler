@@ -8,7 +8,7 @@ X/CX/CCX/P/Rz counts, circuit depth in that gate basis, classical compilation
 time, and gate-level numerical checks. Preparation and Fourier-kinetic circuits
 also include H gates after their established decompositions.
 
-These native counts are **not physical fault-tolerant resource measurements**.
+These native counts are not physical fault-tolerant resource measurements.
 The code does not choose a code distance, compile a two-dimensional layout,
 place magic-state factories, calculate a physical error rate, or estimate
 wall-clock quantum runtime. The architecture used for logical estimates has
@@ -42,7 +42,7 @@ circuits*, Fig. 13. The actual benchmark arithmetic uses exact CCX gates;
 measurement-assisted AND/uncompute substitutions are not silently assumed.
 
 For an arbitrary single-qubit P or Rz rotation with allocated operator error
-\(\delta\), the primary **planning model** is
+\(\delta\), the primary planning model is
 
 \[
 T_{\mathrm{rot}}(\delta)
@@ -86,7 +86,7 @@ Each arbitrary rotation is then assigned an allowance no larger than
 use the declared decimal budgets as exact rational numbers; the code verifies
 that the summed replacement and arbitrary-rotation allowances fit the budget.
 The standard unitary telescoping inequality makes the sum of these allowances
-a valid block error allowance **if** rotations meeting those individual
+a valid block error allowance if rotations meeting those individual
 operator errors are synthesized. The project executes ideal native rotations,
 so measured fidelity excludes this prospective synthesis error.
 
@@ -150,7 +150,7 @@ rotation synthesizers or global circuit optimizers could change the crossover.
 
 The experiment chooses the smallest modelled T count among baseline candidates
 that meet the same error target and requested qubit cap. The comparison with
-the complete compiled portfolio means no **additional** cap beyond the
+the complete compiled portfolio means no additional cap beyond the
 configuration's portfolio limit; it does not mean an unrestricted global
 optimization over all quantum circuits.
 

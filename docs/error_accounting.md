@@ -24,7 +24,7 @@ point Hermiticity and norm errors are measured, not silently renormalized away.
 The smooth experiment uses a periodic potential and a large finite box.
 Euclidean Gaussian tails and periodic boundary treatment are explicitly
 recorded. Spatial convergence is measured against reverse characteristics of
-the **same learned velocity**, not against the intended target alone. Density
+the same learned velocity, not against the intended target alone. Density
 samples at grid nodes normalized to a discrete distribution are not cell
 integrals. Agreement of those grid distributions is a collocation diagnostic.
 

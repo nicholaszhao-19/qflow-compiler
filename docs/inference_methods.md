@@ -28,7 +28,7 @@ the quantum values interpreted on their specified grid:
 | Quantity | Probability or error |
 |---|---:|
 | Target GMM cell probability | 0.1391909763 |
-| Continuous **learned** flow cell probability | 0.1537007642 |
+| Continuous learned flow cell probability | 0.1537007642 |
 | Continuous-time 16-by-16 Hamiltonian reference | 0.1457935716 |
 | Fully compiled 64-step prepared state | 0.1452353756 |
 | Full-circuit versus block-propagation state error | 5.59e-13 |
@@ -45,9 +45,9 @@ relative to the same-grid reference is `-0.000558196`. More measurement shots
 cannot remove either bias. The target-GMM mismatch is separately a model
 error and should not be disguised by cancellation with grid bias.
 
-The preparation contains **186,312 native gates**, including **90,646 CNOTs**,
+The preparation contains 186,312 native gates, including 90,646 CNOTs,
 on eight data qubits. Paying for the complete default likelihood experiment
-gives **23,034,088,640 estimated T gates** under the documented synthesis model.
+gives 23,034,088,640 estimated T gates under the documented synthesis model.
 This is not a measured Clifford+T sequence. The classical finite-grid reference
 was constructed in about 0.094 seconds in the recorded CPU run; exact and
 truncated tensor-event contraction are also available. There is no
@@ -104,7 +104,7 @@ In Qiskit 2.2.2, generic transpilation defaults to the assumption that all input
 qubits are initially zero. That assumption is appropriate for a preparation
 from zero but is not appropriate for a phase oracle acting on arbitrary data.
 During this extension, the full-operator check caught a structured event
-compiled with unused **address** bits borrowed as clean auxiliaries. The event
+compiled with unused address bits borrowed as clean auxiliaries. The event
 and zero reflection now explicitly use `qubits_initially_zero=False`. A
 16-by-16 regression checks all 256 addresses, including the spectator bits.
 This finding concerns an explicitly controlled transpiler assumption, not an
@@ -133,7 +133,7 @@ second-order Strang formula.
 This driver chooses a time-global, sampled potential half-range and the kinetic
 half-range to balance the coefficients. The sampled maximum is a heuristic for
 choosing coefficients, not a certified supremum bound or error certificate.
-The numerical refinement therefore uses **this driver's own preparation** at
+The numerical refinement therefore uses this driver's own preparation at
 32, 64, and 128 steps. It does not reuse temporal error figures obtained with a
 different balance rule.
 
@@ -190,7 +190,7 @@ validation, not a proof that finite-shot likelihood ambiguity is absent.
 The default study uses 64 shots per selected depth and 256 independent
 simulated shot experiments. Binomial counts are sampled from the probabilities
 obtained by native-gate execution. Reported RMSE, error quantiles, outlier
-fractions, and RMSE standard errors are **empirical statistics**. No finite-shot
+fractions, and RMSE standard errors are empirical statistics. No finite-shot
 confidence theorem for MLAE is asserted. In particular, the QPE-based amplitude-
 estimation guarantee in Brassard et al. is not applied to this different
 estimator. Controlled \(A\) operations are unnecessary for this variant and
@@ -209,7 +209,7 @@ There are three distinct comparison targets:
 | Target | What the reported difference measures |
 |---|---|
 | The same compiled probability \(\widetilde p\) | Shot noise and estimator error |
-| The continuous-time **finite-grid** Hamiltonian probability | Persistent product-formula/preparation bias plus shot noise |
+| The continuous-time finite-grid Hamiltonian probability | Persistent product-formula/preparation bias plus shot noise |
 | The classical continuous learned-flow cell probability or target GMM cell probability | Also includes spatial and learned-model differences |
 
 Because every repetition uses a fixed compiled unitary and its exact inverse,
@@ -224,7 +224,7 @@ It is not multiplied by query count merely because the same unitary is reused:
 \operatorname{TV}(|\widetilde\psi|^2,|\psi|^2).
 \]
 
-Prospective errors in **implementing** the prescribed rotations are different.
+Prospective errors in implementing the prescribed rotations are different.
 For that unexecuted stage, a conservative unitary telescoping budget is divided
 over all block occurrences in the complete repeated experiment. The resulting
 T counts use the repository's declared planning model; they are not measured
@@ -273,7 +273,7 @@ gate counts, logical width, CNOT equivalents, and scheduled depths include
 every call. The prospective synthesis allocation also reflects these
 repetitions.
 
-The crossover report first matches the **observed** MLAE RMSE with the
+The crossover report first matches the observed MLAE RMSE with the
 Bernoulli-variance formula \(N_{\rm MC}\simeq
 \widetilde p(1-\widetilde p)/\mathrm{RMSE}^2\). This is an accuracy-sensitivity
 calculation, not a guaranteed-success comparison. A necessary time condition
@@ -287,7 +287,7 @@ N_A t_A+N_E t_E+N_0 t_0+t_{\rm readout}+t_{\rm MLE}
 A conversion of the measured classical ODE throughput into seconds per
 effective serial T is recorded only as a conditional sensitivity proxy. There
 is no physical qubit count, routing, factory, parallelization or hardware clock
-model. Equal observables and **equal total approximation error** would be
+model. Equal observables and equal total approximation error would be
 required for a real end-to-end speed comparison. The available deterministic
 dense and tensor contractions already remove an inference advantage on this
 small materialized-grid workload.
@@ -297,7 +297,7 @@ small materialized-grid workload.
 - D. Layden et al., *Wavefunction Flows*, arXiv:2510.08462,
   Eq. (36) and Theorem 2: <https://arxiv.org/html/2510.08462v1>.
 - Y. Suzuki et al., *Amplitude estimation without phase estimation*, Quantum
-  Information Processing **19**, 75 (2020), Sections 2 and 3.1--3.2,
+  Information Processing 19, 75 (2020), Sections 2 and 3.1--3.2,
   Eqs. (1), (3)--(6), (10)--(11): <https://arxiv.org/abs/1904.10246>,
   <https://doi.org/10.1007/s11128-019-2565-2>.
 - G. Brassard, P. Høyer, M. Mosca and A. Tapp, *Quantum Amplitude Amplification

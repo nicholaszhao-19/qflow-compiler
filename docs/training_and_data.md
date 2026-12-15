@@ -2,7 +2,7 @@
 
 # Learned potentials and data provenance
 
-The repository contains **three actual trained MPS-V potentials**. They were
+The repository contains three actual trained MPS-V potentials. They were
 trained with Sygaldry's released PyTorch implementation, not fitted to invented
 phase tables or substituted with an analytic potential. The two-dimensional
 rank-four checkpoint is the primary generative model; the rank-two checkpoint
@@ -25,7 +25,7 @@ with periodic multilinear spatial interpolation and linear time interpolation.
 
 The public trainer explicitly omits the unpublished definition of the
 `unitarity_weight=0.1` regularizer used for the paper's archived checkpoints.
-These are therefore **fresh training runs with the public code**, not exact
+These are therefore fresh training runs with the public code, not exact
 reproductions of the paper's reported training or numerical tables. No
 archived Sygaldry result is presented as our execution result.
 
@@ -101,7 +101,7 @@ with the same CPU environment. Every stored model tensor, the final loss, and
 the complete validation history were bitwise identical. The replay record is
 `data/checkpoints/gmm_2d_rank2.replay.json`. This is tensor/value reproducibility;
 PyTorch's serialized container bytes need not be identical across a new save.
-No multi-seed robustness claim is made.
+No claim is made about results across seeds.
 
 ## Grid, tensor extraction, and floating-point reference
 
@@ -141,7 +141,7 @@ upstream provider at time knots.
 Gaussian-bridge pairs and runs a separate classical particle ODE with RK4.
 It uses seed 1729, 200 fixed random projection directions, and independent
 target samples. The 2D runs use 2,048 particles and the 4D run uses 1,024.
-The scalar metric below is the average projected **1-Wasserstein** distance,
+The scalar metric below is the average projected 1-Wasserstein distance,
 matching upstream's `sliced_wasserstein`, not its square or a 2-Wasserstein
 metric. These diagnostics do not execute a quantum circuit.
 
@@ -162,7 +162,7 @@ corresponding checkpoint to regenerate the diagnostic arrays.
 
 The rank-two 2D model has a substantial particle-level RK4 refinement
 discrepancy despite a fairly stable projected distribution metric. Its
-continuum generation is **not established as converged**. Rank four improves
+continuum generation is not established as converged. Rank four improves
 both the distribution metric and the refinement diagnostic, which motivates
 using it for the primary flow experiment. The two separately trained ranks
 also have different functions and training durations; their comparison does
