@@ -16,11 +16,6 @@
       "sha256": "ceddcb1cd47763406b5cd6a450a3dcd7f16d3e54b0049ae561fe653388598684"
     },
     {
-      "path": "AGENTS.md",
-      "bytes": 896,
-      "sha256": "baac73f886d9b0fd49b031fdc8b93280dc841d668305607e76cb56034f14df30"
-    },
-    {
       "path": "CHANGELOG.md",
       "bytes": 325,
       "sha256": "04ab4f93419882600c62ae425229128ae1cfa78c053e15bf5fef50c938db2bc3"
@@ -37,8 +32,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 4105,
-      "sha256": "fbb9cea44e6f94d5ab4180218a19630a0bfefeaec8fb91d4bc388b100dc4480f"
+      "bytes": 4085,
+      "sha256": "33f87311edafa9cd956fb0e7892c6806193a6f98771a55173191d6c7241f256f"
     },
     {
       "path": "THIRD_PARTY_NOTICES.md",

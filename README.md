@@ -36,8 +36,8 @@ The certificates apply to the binary64 input tables and the emitted gate angles.
 - [Precision analysis](docs/v03_precision.md) covers integer ranges, rounding and uncomputation.
 - [Validation record](docs/release_audit.md) gives the test results, platform differences and provenance.
 - [Literature and comparison methods](docs/v03_literature.md) explains the relationship to Layden et al., the Sygaldry checkpoint from Kodama et al., and Che and af Klinteberg.
-- [Third-party notices](THIRD_PARTY_NOTICES.md) lists attribution and licenses.
+- [Third-party notices](THIRD_PARTY_NOTICES.md) lists attribution and licences.
 
 The implementation lives in [`src/floworaclebench`](src/floworaclebench/), with [`tests`](tests/) for correctness and [`scripts`](scripts/) and [`configs`](configs/) for reproduction. [`data`](data/) contains checkpoints and saved circuits. [`results`](results/) and [`figures`](figures/) contain the recorded outputs. See the [benchmark provenance](docs/archive/README.md) for the original FlowOracleBench studies.
 
-QFlow Compiler continues the FlowOracleBench experiments. The Python import is `floworaclebench`. AI tools assisted development and review.
+QFlow Compiler continues the FlowOracleBench experiments, so the Python package is still imported as `floworaclebench`.
