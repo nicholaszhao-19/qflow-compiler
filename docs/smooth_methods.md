@@ -120,7 +120,7 @@ velocity on all of \(\mathbb R^2\).
 
 ## 2. Boundary conditions and source preparation
 
-Continuum validation uses the learned periodic velocity and the **periodized**
+Continuum validation uses the learned periodic velocity and the periodized
 Gaussian source on \([-6,6)^2\). The source density is the product of one-dimensional
 Gaussian image sums. The code evaluates images \(j=-2,\ldots,2\) after wrapping
 the evaluation point. The exact infinite image sum is a smooth periodic density.
@@ -221,7 +221,7 @@ K_+,V_+,K_-,V_-,K_-,V_-,K_+,V_+,
 where \(K_\pm=e^{\pm i\alpha K}\),
 \(V_\pm=e^{\pm i\beta V(t_{j+1/2})}\), and
 \(\alpha\beta=\Delta t/2\). The local frozen-generator error is
-\(O(\Delta t^2)\), giving **first-order global** convergence. Midpoint time
+\(O(\Delta t^2)\), giving first-order global convergence. Midpoint time
 sampling does not turn this into a second-order global method. For a fixed
 grid, the code balances the finite-grid kinetic norm and half the potential
 range to choose \(\alpha,\beta\); its numerical values are saved.
@@ -234,8 +234,8 @@ misrepresented as synthesized finite Clifford+T sequences.
 
 ## 4. Measured outcomes and their limits
 
-The source-to-target empirical sliced W1 is **0.41268**, while the learned ODE
-samples give **0.03380**. Independent target samples give **0.02918** under the
+The source-to-target empirical sliced W1 is 0.41268, while the learned ODE
+samples give 0.03380. Independent target samples give 0.02918 under the
 same metric. Each uses 4,096 samples and 128 seeded projection directions.
 These are finite-sample sliced-W1 diagnostics from one training seed. They do
 **not** establish a small total-variation error or that the learned distribution
@@ -270,8 +270,8 @@ Tightening DOP853 from \((10^{-10},10^{-12})\) to
 \(5.00\times10^{-10}\) in vector norm. These controls make the measured spatial
 error interpretable; neither is a machine-certified interval bound.
 
-The fixed-grid product-formula state error decreases from **0.016236** at
-32 steps to **0.00107076** at 512 steps on the 16-by-16 grid, consistent with
+The fixed-grid product-formula state error decreases from 0.016236 at
+32 steps to 0.00107076 at 512 steps on the 16-by-16 grid, consistent with
 first-order global behavior. Increasing the number of steps improves the
 finite-grid simulation while leaving the spatial/model errors unchanged.
 

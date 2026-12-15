@@ -10,9 +10,9 @@ Every input address was checked in 252 oracle circuits, for 15,600 checks in tot
 
 ## Key results
 
-1. **The precision-aware TT compiler reduced projected T count by 20.9% to 60.6%** relative to the uniform-precision implementation. This compares the cheapest candidate in each TT family at the same error target, across eight cases and two tolerances.
-2. **SelectSwap or Walsh had the lowest projected T count in all 16 comparisons.** In a separate baseline sweep, uniform-precision TT used 12.7 to 53.2 times the projected T count of the cheapest alternative across four grids and two tolerances.
-3. **On the 8×8 grid with 64 steps**, the precision-aware compiler reduced the TT circuit from 307 to 267 logical qubits and from 34.43 million to 29.56 million projected T gates per preparation. Walsh used 1.92 million projected T gates. The new TT circuit had an observed total variation distance of 2.41 × 10⁻⁵ and a certified native circuit bound of 0.006121, both relative to the same product formula on that grid.
+1. The precision-aware TT compiler reduced projected T count by 20.9% to 60.6% relative to the uniform-precision implementation. This compares the cheapest candidate in each TT family at the same error target, across eight cases and two tolerances.
+2. SelectSwap or Walsh had the lowest projected T count in all 16 comparisons. In a separate baseline sweep, uniform-precision TT used 12.7 to 53.2 times the projected T count of the cheapest alternative across four grids and two tolerances.
+3. On the 8×8 grid with 64 steps, the precision-aware compiler reduced the TT circuit from 307 to 267 logical qubits and from 34.43 million to 29.56 million projected T gates per preparation. Walsh used 1.92 million projected T gates. The new TT circuit had an observed total variation distance of 2.41 × 10⁻⁵ and a certified native circuit bound of 0.006121, both relative to the same product formula on that grid.
 
 ![Logical qubits and projected T gates at matched error targets, with a precision sweep at fixed rank](figures/v03_oracle_frontier.png)
 
